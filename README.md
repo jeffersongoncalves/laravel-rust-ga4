@@ -2,6 +2,10 @@
 
 # Laravel Rust GA4
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ga4?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ga4/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ga4/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ga4?style=flat-square)](LICENSE.md)
+
 Google Analytics 4 client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - Data API reports, standard and realtime;
