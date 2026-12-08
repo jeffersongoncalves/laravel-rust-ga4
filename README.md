@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-ga4](https://github.com/jeffersongoncal
 
 ```toml
 [dependencies]
-laravel-rust-ga4 = { git = "https://github.com/jeffersongoncalves/laravel-rust-ga4" }
+laravel-rust-ga4 = "0.2"
 ```
 
 ```rust
