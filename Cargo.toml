@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ga4"
+name = "jeffersongoncalves-laravel-rust-ga4"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Google Analytics 4 client for Laravel for Rust: Data API reports,
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ga4"
 keywords = ["laravel", "ga4", "google-analytics", "analytics", "api-client"]
+
+[lib]
+name = "laravel_rust_ga4"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
